@@ -78,7 +78,7 @@ function renderNotes(){
     if(notes.length === 0){
 
         noteContainer.innerHTML= `
-    <div class="empty-state">
+    <div class="empty-state text-black dark:text-white">
             <h2>No notes yet.</h2>
             <p>Create your first note to get started!</p>
             <button class="add-not-btn bg-violet-500 hover:bg-violet-700 text-white px-2 rounded-sm font-semibold" onclick="openNoteDialog()">+Add Your First Note</button>
