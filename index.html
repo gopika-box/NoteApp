@@ -10,20 +10,24 @@
     
     <title>Notes App</title>
 </head>
-<body class="min-h-screen min-w-md bg-gray-100 dark:bg-zinc-900 transition-colors duration-200 px-8">
+<body class="min-h-screen w-full bg-gray-100 dark:bg-zinc-900 transition-colors duration-200 md:px-8">
+    <div class="mx-auto w-full">
+
+   
     <header class="flex justify-between m-6 px-4 py-4">
-        <h1 class="text-3xl font-bold text-gray-900 dark:text-white">Notes App</h1>
+        <h1 class="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white">Notes App</h1>
         <div class="mt-2">
             <button id="addNotesBtn" onclick="openNoteDialog()" class="bg-violet-500 hover:bg-violet-700 text-white px-2 rounded-sm font-semibold">+ Add Notes</button>
             <button id="themeToggleBtn" class="hover:bg-yellow-100 rounded-sm bg-white">🌙</button>
         </div>
     </header>
+
     <main id="notesContainer" class="notes-grid">
 
         
 
     </main>
-
+     </div>
 
     <dialog id="noteDialog" class="m-auto backdrop:bg-slate-900/40 rounded-2xl bg-white dark:bg-slate-800 p-6 shadow-xl max-w-md w-full border border-slate-200 dark:border-slate-700">
         <div class="dialog-content ">
